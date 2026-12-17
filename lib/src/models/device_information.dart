@@ -1,6 +1,5 @@
 import 'dart:io';
 
-import 'package:advertising_id/advertising_id.dart';
 import 'package:device_info_plus/device_info_plus.dart';
 
 abstract class DeviceInformation {
@@ -57,7 +56,7 @@ abstract class DeviceInformation {
         model: iosInfo.model,
         manufacturer: iosInfo.name,
         fcmToken: fcmToken,
-        identifier: await AdvertisingId.id(true) ?? unknown,
+        identifier: unknown,
       ).toJson();
     }
     return <String, dynamic>{};

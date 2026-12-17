@@ -86,3 +86,6 @@
 - Removed build_runner code generations
 - Removed redundant libraries - retrofit, json_serialization, firebase_notifications
 - Updated function param from appDomain -> baseUrl
+# [1.1.1]
+
+- iOS: the SDK no longer requests App Tracking Transparency and no longer depends on advertising_id
