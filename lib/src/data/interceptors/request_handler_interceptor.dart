@@ -7,7 +7,7 @@ import 'package:flutter_user_sdk/src/utils/extensions/request_options_serializer
 
 const String userKeyHeaderKey = 'X-User-Key';
 
-class RequestHandlerInterceptor implements Interceptor {
+class RequestHandlerInterceptor extends Interceptor {
   final String mobileSdkKey;
 
   final CacheRepository cacheRepository;
